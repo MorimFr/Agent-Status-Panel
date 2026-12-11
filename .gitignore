@@ -1,0 +1,10 @@
+# Segredos
+.env
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Editores
+.vscode/
